@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Run unit tests
+        run: npm run test:coverage
+
+      - run: npm run typecheck
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+
+      - name: Generate sitemap
+        env:
+          VITE_SITE_URL: ${{ secrets.SITE_URL }}
+          VITE_ENV_NAME: production
+        run: npm run sitemap
+
+      - name: Build
+        env:
+          VITE_COOKIEBOT_ID: ${{ secrets.VITE_COOKIEBOT_ID }}
+          VITE_GA_ID: ${{ secrets.VITE_GA_ID }}
+          VITE_ADSENSE_PUB_ID: ${{ secrets.VITE_ADSENSE_PUB_ID }}
+          VITE_ADSENSE_SLOT_1: ${{ secrets.VITE_ADSENSE_SLOT_1 }}
+          VITE_ADSENSE_SLOT_2: ${{ secrets.VITE_ADSENSE_SLOT_2 }}
+          VITE_ADSENSE_SLOT_3: ${{ secrets.VITE_ADSENSE_SLOT_3 }}
+          VITE_SITE_URL: ${{ secrets.SITE_URL }}
+          VITE_ENV_NAME: production
+        run: npm run build
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist

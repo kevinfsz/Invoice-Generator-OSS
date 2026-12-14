@@ -1,0 +1,108 @@
+/* Top navigation bar styles using Sass */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: saturate(180%) blur(6px);
+  background: color-mix(in oklab, white 85%, transparent);
+  &.dark {
+    background: color-mix(in oklab, #0b1324 85%, transparent);
+  }
+}
+
+/* Custom shadow per request */
+.navbar-shadow {
+  box-shadow: 0 .375rem 1.5rem 0 rgba(140, 152, 164, .125);
+}
+
+.navbar .action-icons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Remove borders/outlines for icon buttons per requirement */
+.navbar .action-icons button,
+.navbar .action-icons span[role="button"] {
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+}
+
+/* Maintain hover feedback without border */
+.navbar .action-icons button:hover,
+.navbar .action-icons span[role="button"]:hover {
+  background: color-mix(in oklab, white 80%, transparent);
+}
+
+.dark .navbar .action-icons button:hover,
+.dark .navbar .action-icons span[role="button"]:hover,
+.navbar.dark .action-icons button:hover,
+.navbar.dark .action-icons span[role="button"]:hover {
+  background: color-mix(in oklab, #0b1324 80%, transparent);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 16px;
+  gap: 8px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0.2px;
+  flex: 1 1 auto;
+  min-width: 0; /* 允许文本截断而不是挤压到其它元素 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nav-menu {
+  display: none;
+  gap: 20px;
+  align-items: center;
+  @media (min-width: 768px) {
+    display: flex;
+  }
+  a {
+    font-size: 14px;
+    color: hsl(var(--foreground));
+    opacity: 0.85;
+    text-decoration: none;
+    &:hover { opacity: 1; }
+  }
+}
+
+.action-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-shrink: 0; /* 防止图标被压缩导致重叠 */
+  button {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--background));
+  }
+}
+
+/* 移动端优化，避免重叠并提升点击目标可见性 */
+@media (max-width: 480px) {
+  .navbar-inner { height: 56px; padding: 0 12px; }
+  .brand { font-size: 16px; gap: 8px; }
+  .brand img { width: 28px; height: 28px; }
+  .action-icons { gap: 6px; }
+  .action-icons button,
+  .action-icons span[role="button"] { width: 40px; height: 40px; }
+}

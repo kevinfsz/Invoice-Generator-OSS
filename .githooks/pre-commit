@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+# Prevent committing any .env* files except .env.example
+for file in $(git diff --cached --name-only); do
+  case "$file" in
+    .env.example)
+      ;;
+    .env|.env.*)
+      echo "[BLOCKED] Attempt to commit $file. Secrets must not be committed."
+      echo "Add secrets to untracked local files (e.g., .env.development.local)."
+      exit 1
+      ;;
+  esac
+done
+
+exit 0

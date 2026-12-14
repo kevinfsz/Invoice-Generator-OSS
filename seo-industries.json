@@ -1,0 +1,905 @@
+[
+  {
+    "slug": "graphic-designers-invoice-template",
+    "notes": "Rights transferred upon full payment.",
+    "industryName": "Graphic Designers",
+    "seoTitle": "Graphic Designer Invoice Template with Copyright Transfer",
+    "seoDescription": "Generate designer invoices with usage rights, revision caps, and due dates. Export PDF, add deposits, and attach copyright transfer.",
+    "heroTitle": "Professional Invoice Generator for Graphic Designers",
+    "introText": "Design projects hinge on clear scope, usage rights, and delivery milestones. A specialized invoice ensures licensing terms and copyright transfer are explicit, reducing disputes. It also clarifies revision limits and payment schedules.",
+    "painPoints": [
+      "State usage rights and licensing in plain language",
+      "Include copyright transfer upon final payment",
+      "Control scope creep with revision caps and change fees"
+    ],
+    "defaultLineItems": [
+      { "description": "Logo concept & design package", "price": 0 },
+      { "description": "Brand style guide & asset handover", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I include copyright transfer in a design invoice?", "answer": "Add a clause stating copyright transfers upon receipt of final payment and specify any retained moral rights or usage limitations." },
+      { "question": "Should designers bill hourly or flat fee?", "answer": "For defined deliverables, flat fees help manage expectations. Use hourly for open-ended tasks and list caps to prevent overages." }
+    ],
+    "bestPractices": [
+      "Define deliverables, revision caps, and approval checkpoints",
+      "Specify licensing scope: regions, media, and duration",
+      "Attach asset handover checklist with file formats and color profiles"
+    ],
+    "clauseExamples": [
+      "Copyright transfers to Client upon receipt of final payment.",
+      "Client is granted non-exclusive, worldwide usage for agreed media for 3 years.",
+      "Additional revisions beyond two rounds billed at the hourly rate."
+    ],
+    "commonMistakes": [
+      "Unclear licensing scope leading to unauthorized use",
+      "No revision cap causing scope creep",
+      "Missing copyright transfer timing"
+    ]
+  },
+  {
+    "slug": "construction-contractor-invoice-template",
+    "notes": "Payment due upon completion. Warranty valid for 1 year.",
+    "industryName": "Construction Contractors",
+    "seoTitle": "Contractor Invoice: Labor vs Materials & Change Orders",
+    "seoDescription": "Invoice labor vs materials, track change orders, and progress billing. Add retainage, lien waiver notice, and attach vendor receipts.",
+    "heroTitle": "Construction Invoice Generator for Contractors",
+    "introText": "Contract work requires a clear Labor vs Materials breakdown to satisfy clients and lenders. Change orders, progress billing, and retainage must be tracked precisely. A specialized invoice protects cash flow and compliance.",
+    "painPoints": [
+      "Separate Labor vs Materials for transparency",
+      "Track change orders with approvals and dates",
+      "Handle progress billing and retainage calculation"
+    ],
+    "defaultLineItems": [
+      { "description": "Labor — framing crew (hours)", "price": 0 },
+      { "description": "Materials — lumber, fasteners & consumables", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I invoice labor vs materials separately?", "answer": "Create distinct line items for labor hours and material purchases, and attach vendor receipts. Summaries should show subtotals for each category." },
+      { "question": "What is retainage and how is it shown?", "answer": "Retainage is a held percentage until completion. Show it as a deduction line, note total retained to date, and include release terms per contract." }
+    ],
+    "bestPractices": [
+      "Separate Labor vs Materials with subtotals",
+      "Track change orders with signatures and dates",
+      "Include retainage percentage and release conditions"
+    ],
+    "clauseExamples": [
+      "Change orders require written approval and are billed per revised scope.",
+      "Retainage of 10% withheld until substantial completion and final inspection.",
+      "Workmanship warranty valid for 12 months from completion date."
+    ],
+    "commonMistakes": [
+      "Mixing labor and materials without subtotals",
+      "Executing work before signed change orders",
+      "Omitting retainage terms from invoice"
+    ]
+  },
+  {
+    "slug": "proforma-invoice-international-trade",
+    "taxLabel": "VAT/GST",
+    "industryName": "International Trade (Proforma)",
+    "seoTitle": "Proforma Invoice: HS Codes, Incoterms, and Banking",
+    "seoDescription": "Build proforma invoices with HS codes, Incoterms, and SWIFT details. Include exporter/importer data, currency, and shipment terms for customs.",
+    "heroTitle": "Proforma Invoice Generator for International Trade",
+    "introText": "Proforma invoices act as a pre-shipment quote that customs, banks, and buyers rely on. They must include HS codes, Incoterms, and payment instructions. Accurate data reduces clearance delays and payment friction.",
+    "painPoints": [
+      "Add HS codes, country of origin, and product specs",
+      "Specify Incoterms, shipment mode, and ports",
+      "List bank details, SWIFT/IBAN, and payment terms"
+    ],
+    "defaultLineItems": [
+      { "description": "Goods — product description with HS code", "price": 0 },
+      { "description": "Freight & insurance (per Incoterm)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What must a proforma invoice include for customs?", "answer": "Include HS codes, quantities, unit values, origin, Incoterms, buyer/seller details, and a signature. Match packing list and shipment data." },
+      { "question": "How do I show Incoterms and consignee info?", "answer": "Add an Incoterms field (e.g., FOB, CIF), shipment mode, ports, and consignee details. Align responsibilities and cost allocation accordingly." }
+    ],
+    "bestPractices": [
+      "Include HS codes, country of origin, and product specs",
+      "State Incoterms with shipment mode and ports",
+      "Provide banking details (SWIFT/IBAN) and payment terms"
+    ],
+    "clauseExamples": [
+      "Incoterms: CIF Shanghai; seller covers freight and insurance.",
+      "Payment via bank transfer; SWIFT and IBAN provided on invoice.",
+      "Proforma valid for 30 days; prices subject to FX fluctuations."
+    ],
+    "commonMistakes": [
+      "Missing HS codes causing customs delays",
+      "Incorrect Incoterms allocation of costs",
+      "No banking identifiers for international payment"
+    ]
+  },
+  {
+    "slug": "freelance-writers-invoice-template",
+    "industryName": "Freelance Writers",
+    "seoTitle": "Freelance Writer Invoice: Per-Word, Kill Fee, Rights",
+    "seoDescription": "Invoice per-word rates, deadlines, revision limits, and rush fees. Add kill fees, usage rights, and notes for editor approval.",
+    "heroTitle": "Invoice Generator for Freelance Writers",
+    "introText": "Editorial work often bills per-word and includes revision windows. Clear kill fee and licensing terms prevent misunderstandings. A tailored invoice sets expectations on deadlines and scope.",
+    "painPoints": [
+      "List per-word rates with word count totals",
+      "Include kill fee and revision policy terms",
+      "Clarify usage rights and publication license"
+    ],
+    "defaultLineItems": [
+      { "description": "Article — 1,200 words @ agreed rate", "price": 0 },
+      { "description": "Research, interviews & sourcing", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I invoice per-word rates?", "answer": "Add the word count, agreed rate, and subtotal. Include a note on whether headlines, captions, and pull quotes are included." },
+      { "question": "What is a kill fee and how do I add it?", "answer": "A kill fee compensates if the piece isn’t published. Add a separate line item with the agreed percentage or fixed amount." }
+    ],
+    "bestPractices": [
+      "Specify per-word rate and inclusions (headline, captions)",
+      "Set revision window and number of rounds",
+      "Define kill fee and publication license terms"
+    ],
+    "clauseExamples": [
+      "Kill fee of 50% applies if the article is not published.",
+      "Publisher is licensed first-publication rights; author retains copyright.",
+      "Two revision rounds included if requested within 7 days."
+    ],
+    "commonMistakes": [
+      "No per-word inclusions defined",
+      "No kill fee agreed",
+      "Unlimited revisions without timeline"
+    ]
+  },
+  {
+    "slug": "business-consultants-invoice-template",
+    "industryName": "Business Consultants",
+    "seoTitle": "Consultant Invoice: Retainers, Milestones, Billable Hours",
+    "seoDescription": "Bill retainers, milestones, and hours with timesheets. Track expense reimbursements, attach receipts, and show SOW deliverables and outcomes.",
+    "heroTitle": "Invoice Generator for Business Consultants",
+    "introText": "Consulting engagements blend retainers, milestones, and hourly work. A specialized invoice aligns with the SOW, tracks billable time, and documents reimbursable expenses. This clarity supports executive approvals.",
+    "painPoints": [
+      "Summarize billable hours with timesheets",
+      "Show retainer balances and milestone billing",
+      "Itemize expense reimbursements with receipts"
+    ],
+    "defaultLineItems": [
+      { "description": "Discovery & assessment (hours)", "price": 0 },
+      { "description": "Travel & expenses (receipts attached)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I handle retainer balances?", "answer": "List the retainer received, drawdowns per invoice, and remaining balance. Note replenishment rules per the SOW." },
+      { "question": "How do I invoice milestones vs time & materials?", "answer": "Use fixed-fee lines for milestones and separate hourly lines for T&M. Clearly reference deliverables and acceptance criteria." }
+    ],
+    "bestPractices": [
+      "Track billable hours with timesheets and activity summaries",
+      "Use retainers with clear drawdown rules",
+      "Itemize reimbursable expenses with receipts"
+    ],
+    "clauseExamples": [
+      "Retainer applied against hours at the agreed rate; balance replenished when below threshold.",
+      "Expenses reimbursed at cost with attached receipts and prior approval.",
+      "Milestones billed upon acceptance per SOW criteria."
+    ],
+    "commonMistakes": [
+      "Untracked hours lacking timesheet detail",
+      "No retainer replenishment rule",
+      "Milestones billed without acceptance criteria"
+    ]
+  },
+    {
+    "slug": "web-development-invoice-template",
+    "industryName": "Web Developers",
+    "seoTitle": "Web Developer Invoice: Milestones, Hosting & Maintenance",
+    "seoDescription": "Invoice for web development milestones, hosting fees, and ongoing maintenance. Track server costs, bug fixes, and feature additions with clear payment terms.",
+    "heroTitle": "Invoice Generator for Web Developers",
+    "introText": "Web development billing requires distinguishing between one-off project milestones and recurring costs like hosting or maintenance. Clear scope definitions prevent 'feature creep' and ensure you get paid for bug fixes vs. new builds.",
+    "painPoints": [
+      "Separate recurring hosting/maintenance from project fees",
+      "Define scope to prevent unpaid feature creep",
+      "Bill for third-party plugin or API costs"
+    ],
+    "defaultLineItems": [
+      { "description": "Frontend development - Milestone 1", "price": 0 },
+      { "description": "Monthly Server Maintenance & Backup", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I bill for hosting and domains?", "answer": "List them as separate line items. If you markup these costs, ensure the total is clear. Set these as recurring items if billing monthly/annually." },
+      { "question": "Should I charge hourly or per project?", "answer": "Use project-based billing for defined scopes to reward efficiency. Use hourly billing for maintenance, debugging, or undefined scope changes." }
+    ],
+    "bestPractices": [
+      "Clearly separate development fees from recurring hosting",
+      "Specify browser support and device testing scope",
+      "Include terms for post-launch support window"
+    ],
+    "clauseExamples": [
+      "Hosting fees are billed annually in advance; non-payment may result in suspension.",
+      "Post-launch bug fixes covered for 30 days; new features billed hourly.",
+      "Source code rights transfer upon full payment of the final invoice."
+    ],
+    "commonMistakes": [
+      "Bundling hosting with development fees",
+      "Undefined post-launch support period",
+      "Forgetting to bill for premium plugin licenses"
+    ]
+  },
+  {
+    "slug": "photography-invoice-template",
+    "industryName": "Photographers",
+    "seoTitle": "Photography Invoice: Day Rates, Licensing & Usage Rights",
+    "seoDescription": "Create photography invoices with day rates, editing fees, and licensing terms. Specify usage rights, media types, and duration to protect your copyright.",
+    "heroTitle": "Professional Invoice Template for Photographers",
+    "introText": "Photography isn't just about the shoot; it's about the usage rights. Your invoice must clearly stipulate where, how long, and in what media the images can be used. Separate your creative fee from expenses like travel and assistants.",
+    "painPoints": [
+      "Clearly define image usage rights and duration",
+      "Bill for pre-production and post-processing time",
+      "Recover travel and equipment rental expenses"
+    ],
+    "defaultLineItems": [
+      { "description": "Creative Fee / Day Rate (8 hours)", "price": 0 },
+      { "description": "Commercial Usage License (1 Year, Web Only)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What is a usage license?", "answer": "It grants the client permission to use photos for specific purposes (e.g., social media, print) for a set time, while you retain the copyright." },
+      { "question": "How do I charge for overtime?", "answer": "State your standard day length (e.g., 10 hours) and list an hourly overtime rate for anything exceeding that in your terms." }
+    ],
+    "bestPractices": [
+      "Itemize Creative Fee separate from Licensing Fee",
+      "Specify 'delivered image count' and format",
+      "Include a model release status if applicable"
+    ],
+    "clauseExamples": [
+      "Usage rights granted only upon full payment of this invoice.",
+      "Client assumes liability for all talent and location releases.",
+      "Overtime billed at 1.5x the hourly breakdown of the day rate."
+    ],
+    "commonMistakes": [
+      "Granting 'unlimited usage' without premium pricing",
+      "Forgetting to bill for travel or location permits",
+      "Not specifying the number of final edited images"
+    ]
+  },
+  {
+    "slug": "auto-repair-mechanic-invoice",
+    "industryName": "Auto Mechanics",
+    "seoTitle": "Auto Repair Invoice: Parts, Labor, VIN & Odometer",
+    "seoDescription": "Generate auto repair invoices with VIN, odometer readings, and separated parts/labor. include warranty terms, shop supplies, and hazmat disposal fees.",
+    "heroTitle": "Invoice Generator for Auto Repair Shops",
+    "introText": "Auto repair invoices serve as a legal record of work performed. They must include the vehicle's VIN, mileage, and a strict separation of Parts vs. Labor for tax and warranty purposes. Don't forget environmental fees for disposal.",
+    "painPoints": [
+      "Record VIN, Year, Make, Model, and Odometer",
+      "Separate Parts (taxable) from Labor (often non-taxable)",
+      "Include Hazmat and Shop Supply fees"
+    ],
+    "defaultLineItems": [
+      { "description": "Labor: Brake Pad Replacement (1.5 hrs)", "price": 0 },
+      { "description": "Parts: Ceramic Brake Pads (Set of 4)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Why do I need the VIN on the invoice?", "answer": "The VIN ensures the parts and warranty are tied to the specific vehicle. It is also often required for insurance claims and resale history." },
+      { "question": "How do I handle shop supplies?", "answer": "Charge a flat percentage (e.g., 5% of labor) or a fixed fee to cover small consumables like grease, rags, and cleaners." }
+    ],
+    "bestPractices": [
+      "Always record incoming and outgoing mileage",
+      "List part numbers and warranty period for specific parts",
+      "Add a disclaimer for 'estimates vs actuals'"
+    ],
+    "clauseExamples": [
+      "Parts warranty: 12 months / 12,000 miles, whichever comes first.",
+      "Shop assumes no liability for theft or damage to vehicle while on premises.",
+      "Labor is not guaranteed on customer-supplied parts."
+    ],
+    "commonMistakes": [
+      "Omitting the Odometer reading",
+      "Forgetting to charge for hazardous waste disposal",
+      "Not getting authorization signatures for extra work"
+    ]
+  },
+  {
+    "slug": "catering-event-invoice-template",
+    "industryName": "Catering & Events",
+    "seoTitle": "Catering Invoice: Headcount, Deposits & Service Charges",
+    "seoDescription": "Invoice for catering events with per-head costs, service charges, and gratuity. Track deposits, dietary requests, and rental equipment fees.",
+    "heroTitle": "Invoice Template for Caterers and Event Planners",
+    "introText": "Catering billing relies on accurate headcounts and strict deposit schedules. Your invoice needs to clearly show the cost per person, mandatory service charges, and policies for breakage or last-minute cancellations.",
+    "painPoints": [
+      "Adjust totals based on final headcount guarantee",
+      "Clearly display Service Charge vs. Gratuity",
+      "Bill for equipment rentals and breakage deposits"
+    ],
+    "defaultLineItems": [
+      { "description": "Buffet Menu - Standard Package (50 guests)", "price": 0 },
+      { "description": "Service Charge (18%)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "When should the final invoice be sent?", "answer": "Usually, a deposit is paid upfront. The final invoice, adjusted for the final headcount and extra consumption, is sent immediately after the event." },
+      { "question": "Is a service charge the same as a tip?", "answer": "No. A service charge covers operational costs (admin, setup). Gratuity is for staff. Your invoice must distinguish these clearly." }
+    ],
+    "bestPractices": [
+      "Include a 'Final Headcount Due Date'",
+      "List dietary restrictions or special menu items",
+      "Separate food costs from labor and rentals"
+    ],
+    "clauseExamples": [
+      "Final headcount required 72 hours prior to event; no reductions after this date.",
+      "50% non-refundable deposit required to secure the date.",
+      "Client is responsible for replacement cost of broken or missing rental items."
+    ],
+    "commonMistakes": [
+      "Confusing Service Charge with Gratuity",
+      "Not specifying a deadline for headcount changes",
+      "Forgetting overtime fees for events running late"
+    ]
+  },
+  {
+    "slug": "legal-attorney-invoice-template",
+    "industryName": "Legal & Attorneys",
+    "seoTitle": "Legal Invoice: Retainers, Trust Accounts & Billable Hours",
+    "seoDescription": "Generate legal invoices with 0.1-hour increments, trust account summaries, and case reference numbers. compliant with bar association billing standards.",
+    "heroTitle": "Legal Invoice Generator for Attorneys",
+    "introText": "Legal billing requires precision and compliance. Invoices often need to break down time in 6-minute increments (0.1 hours) and strictly track Trust Account (IOLTA) usage. Detailed descriptions are vital for justifying fees to clients.",
+    "painPoints": [
+      "Bill in specific time increments (e.g., 0.1 hour)",
+      "Show Trust Account (Retainer) balance and activity",
+      "Reference Case/Matter Number on every document"
+    ],
+    "defaultLineItems": [
+      { "description": "Legal Research: Case Law Precedents (2.4 hrs)", "price": 0 },
+      { "description": "Court Filing Fee (Reimbursement)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How detailed should descriptions be?", "answer": "Very detailed. Instead of 'Meeting', write 'Client meeting re: deposition strategy'. This prevents disputes and is often required by courts." },
+      { "question": "How do I handle court fees?", "answer": "Bill these as 'Costs/Expenses'. If paid from the Trust Account, note the withdrawal clearly in the statement section." }
+    ],
+    "bestPractices": [
+      "Use standard codes (UTBMS) if required by corporate clients",
+      "Always show the 'Previous Balance' and 'Payments Received'",
+      "Separate professional fees from administrative costs"
+    ],
+    "clauseExamples": [
+      "Services billed in 0.1-hour increments.",
+      "Costs advanced by the firm are due upon receipt.",
+      "Please include Matter #12345 on your check or wire transfer."
+    ],
+    "commonMistakes": [
+      "Vague descriptions like 'For Services Rendered'",
+      "Mixing Trust Account funds with Operating funds",
+      "Failing to bill for administrative time or copies"
+    ]
+  },
+  {
+    "slug": "hvac-technician-invoice",
+    "industryName": "HVAC Technicians",
+    "seoTitle": "HVAC Invoice: Equipment, Warranty & EPA Compliance",
+    "seoDescription": "Invoice for HVAC installation and repair. Record model numbers, SEER ratings, refrigerant usage, and warranty terms. Professional PDF for insurance claims.",
+    "heroTitle": "Invoice Generator for HVAC Professionals",
+    "introText": "HVAC invoices must be detailed enough for warranty registration and insurance claims. You need to list equipment Model and Serial numbers, refrigerant amounts used (for EPA compliance), and labor terms.",
+    "painPoints": [
+      "Record Equipment Model/Serial Numbers for warranty",
+      "Document refrigerant usage (lbs) for EPA records",
+      "Offer financing disclosure or maintenance plan options"
+    ],
+    "defaultLineItems": [
+      { "description": "Diagnostic Fee / Trip Charge", "price": 0 },
+      { "description": "Capacitor Replacement (Part & Labor)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Why include model/serial numbers?", "answer": "Manufacturers require these for warranty claims. Homeowners also need them to prove the value of improvements for home resale or insurance." },
+      { "question": "How to bill for after-hours calls?", "answer": "Include a line item for 'Emergency Service Surcharge' or 'After-Hours Premium' to justify higher rates clearly." }
+    ],
+    "bestPractices": [
+      "List SEER ratings for new installations",
+      "Recommend a maintenance contract on the invoice",
+      "Get a signature acknowledging work completion"
+    ],
+    "clauseExamples": [
+      "Warranty: 1-year labor, 10-year parts (manufacturer).",
+      "Payment due upon completion of service.",
+      "System charged with 2 lbs of R-410A refrigerant."
+    ],
+    "commonMistakes": [
+      "Forgetting to list the specific unit worked on",
+      "Not separating the 'Trip Charge' from labor",
+      "Omitting financing terms if applicable"
+    ]
+  },
+  {
+    "slug": "social-media-marketing-invoice",
+    "industryName": "Social Media Managers",
+    "seoTitle": "Social Media Invoice: Ad Spend vs Management Fee",
+    "seoDescription": "Invoice for social media management. Separate ad spend reimbursement from monthly management fees. Track content deliverables and analytics reporting costs.",
+    "heroTitle": "Social Media Management Invoice Template",
+    "introText": "Social Media Managers often front the cost for Ads, which makes invoicing tricky. You must separate 'Ad Spend Reimbursement' (non-taxable income usually) from your 'Management Fee'. Clear deliverables prevent scope creep.",
+    "painPoints": [
+      "Separate Ad Spend (Client Budget) from Service Fee",
+      "Detail deliverables (e.g., 5 posts/week, 2 stories)",
+      "Bill for community management and reporting time"
+    ],
+    "defaultLineItems": [
+      { "description": "Monthly Management Fee (Platform: Instagram)", "price": 0 },
+      { "description": "Ad Spend Reimbursement (Aug 1 - Aug 31)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Should I pay for ads or the client?", "answer": "Ideally, the client's card is attached to the ad account. If you pay, invoice it as 'Reimbursement' and attach the platform receipt." },
+      { "question": "How do I charge for extra posts?", "answer": "Have a 'la carte' rate for additional content beyond the retainer scope and list them as separate line items." }
+    ],
+    "bestPractices": [
+      "Attach platform receipts for Ad Spend verification",
+      "Define response time expectations in notes",
+      "Charge extra for asset creation vs. just posting"
+    ],
+    "clauseExamples": [
+      "Ad spend reimbursement is due immediately upon receipt.",
+      "Management fee covers 3 posts/week; additional posts billed at $50/ea.",
+      "Client retains ownership of all creative assets upon payment."
+    ],
+    "commonMistakes": [
+      "Paying for ads without immediate reimbursement terms",
+      "Vague scope like 'Managing Facebook' without quantity limits",
+      "Not charging for community engagement/replying time"
+    ]
+  },
+  {
+    "slug": "landscaping-lawn-care-invoice",
+    "industryName": "Landscaping & Lawn Care",
+    "seoTitle": "Landscaping Invoice: Recurring Maintenance & Materials",
+    "seoDescription": "Invoice for lawn mowing, hardscaping, and seasonal cleanup. Handle recurring monthly billing, material costs (mulch/plants), and seasonal surcharges.",
+    "heroTitle": "Invoice Generator for Landscapers",
+    "introText": "Landscaping billing is often recurring (monthly maintenance) or project-based (hardscaping). Your invoice needs to handle frequency, specific material costs (like cubic yards of mulch), and seasonal variations.",
+    "painPoints": [
+      "Manage recurring monthly maintenance billing",
+      "Itemize plants and materials (mulch, fertilizer)",
+      "Add seasonal surcharges for leaf removal or snow"
+    ],
+    "defaultLineItems": [
+      { "description": "Monthly Lawn Maintenance (Cut, Trim, Blow)", "price": 0 },
+      { "description": "Mulch Installation (5 cubic yards)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I bill for weather delays?", "answer": "Your contract should specify that monthly rates are flat, regardless of rain delays, or bill per-cut. Note the service dates on the invoice." },
+      { "question": "Should I charge tax on plants?", "answer": "In many jurisdictions, plants and materials are taxable, while labor might not be. Check local laws and separate them on the invoice." }
+    ],
+    "bestPractices": [
+      "List the specific dates service was performed",
+      "Group materials separate from labor for tax clarity",
+      "Include a 'Next Service Date' note"
+    ],
+    "clauseExamples": [
+      "Monthly maintenance due on the 1st of the month.",
+      "Extra debris removal due to storm damage billed at hourly rate.",
+      "Plant warranty valid only if automatic irrigation is present."
+    ],
+    "commonMistakes": [
+      "Underestimating material quantities in fixed quotes",
+      "Not billing for green waste disposal fees",
+      "Forgetting to charge for seasonal aeration/seeding"
+    ]
+  },
+  {
+    "slug": "trucking-logistics-invoice-template",
+    "industryName": "Trucking & Logistics",
+    "seoTitle": "Trucking Invoice: Rate per Mile, Detention & Fuel",
+    "seoDescription": "Invoice for freight and trucking. Calculate rate per mile, fuel surcharges, detention pay, and lumper fees. Attach Bill of Lading (BOL) references.",
+    "heroTitle": "Freight & Trucking Invoice Generator",
+    "introText": "Trucking invoices must match the Rate Confirmation exactly to get paid. You need to calculate fuel surcharges (FSC), track detention time at docks, and reference the Bill of Lading (BOL) number to avoid rejection by brokers.",
+    "painPoints": [
+      "Calculate Fuel Surcharge (FSC) accurately",
+      "Bill for Detention/Layover time",
+      "Reference BOL and Load Numbers clearly"
+    ],
+    "defaultLineItems": [
+      { "description": "Freight Charge: 500 miles @ $2.50/mile", "price": 0 },
+      { "description": "Fuel Surcharge (FSC)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What is detention pay?", "answer": "Fees charged when a driver waits at a shipper/receiver longer than the allowed free time (usually 2 hours). It must be noted on the BOL." },
+      { "question": "Why do I need the BOL number?", "answer": "The BOL is the proof of delivery. Brokers and shippers will not pay an invoice without a matching BOL reference." }
+    ],
+    "bestPractices": [
+      "Attach scanned signed BOL to the invoice",
+      "Separate Line Haul rate from Accessorials (Lumper, Tarp)",
+      "Include factoring company notice of assignment if applicable"
+    ],
+    "clauseExamples": [
+      "Detention charged at $50/hour after 2 hours free time.",
+      "Lumper receipt attached; reimbursement required.",
+      "Payment remittance to [Factoring Company Name] only."
+    ],
+    "commonMistakes": [
+      "Missing the Load # or Reference #",
+      "Failing to get signatures for detention time",
+      "Not calculating FSC based on current index"
+    ]
+  },
+  {
+    "slug": "virtual-assistant-invoice-template",
+    "industryName": "Virtual Assistants",
+    "seoTitle": "Virtual Assistant Invoice: Hourly Logs & Task Lists",
+    "seoDescription": "Invoice for VA services. Attach time logs, task summaries, and expense reimbursements. Handle retainer packages and overage hours.",
+    "heroTitle": "Invoice Template for Virtual Assistants",
+    "introText": "Virtual Assistants usually work on retainers or hourly blocks. Trust is key, so your invoice should include a detailed task summary or time log showing exactly how the hours were used. Don't forget to bill for software subscriptions bought for the client.",
+    "painPoints": [
+      "Break down hours by task category",
+      "Track retainer hours used vs remaining",
+      "Bill for software/tools purchased on behalf of client"
+    ],
+    "defaultLineItems": [
+      { "description": "VA Services: Email & Calendar Management (10 hrs)", "price": 0 },
+      { "description": "Monthly Retainer Package (20 hours)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I show remaining hours?", "answer": "Add a note section: 'Starting Balance: 20hrs, Used: 15hrs, Rollover: 5hrs'. This helps clients plan the next month." },
+      { "question": "Should I charge for communication time?", "answer": "Yes, time spent on Slack/Zoom with the client is billable work. List it in your time log." }
+    ],
+    "bestPractices": [
+      "Use time-tracking software to generate proofs",
+      "Define 'rollover' policies for unused retainer hours",
+      "Set payment terms to 'Due on Receipt' for retainers"
+    ],
+    "clauseExamples": [
+      "Retainer hours do not roll over to the next month.",
+      "Overage hours billed at standard hourly rate of $X.",
+      "Software subscriptions reimbursed upon receipt."
+    ],
+    "commonMistakes": [
+      "Vague descriptions like 'Admin work'",
+      "Allowing unlimited rollover of hours",
+      "Not invoicing ahead for the next month's retainer"
+    ]
+  },
+  {
+    "slug": "translation-services-invoice",
+    "industryName": "Translators",
+    "seoTitle": "Translator Invoice: Per Word, Proofreading & Rush Fees",
+    "seoDescription": "Invoice for translation services. Bill by source word count, add proofreading fees, and rush charges. Specify language pair and certification status.",
+    "heroTitle": "Invoice Generator for Translators",
+    "introText": "Translators typically bill by 'Source Word Count'. Invoices need to specify the language pair, the document type, and any extra services like certification, desktop publishing (DTP), or rush delivery.",
+    "painPoints": [
+      "Bill by Source Word Count (most common standard)",
+      "Apply weighted rates for 'fuzzy matches' (CAT tools)",
+      "Charge for Rush Turnaround or Certification"
+    ],
+    "defaultLineItems": [
+      { "description": "Translation (English to Spanish): 2,500 words", "price": 0 },
+      { "description": "Proofreading & Editing Service", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What is a weighted word count?", "answer": "If using Translation Memory software, you charge less for repeated phrases. Your invoice can show a breakdown: New Words (100%), Fuzzy (50%), Reps (20%)." },
+      { "question": "How do I charge for certification?", "answer": "Add a flat fee per document for the Notarized Affidavit of Accuracy." }
+    ],
+    "bestPractices": [
+      "State the specific file names translated",
+      "List the Source and Target languages clearly",
+      "Add a surcharge for difficult technical/legal content"
+    ],
+    "clauseExamples": [
+      "Rates based on source word count of final document.",
+      "Rush fee of 25% applied for weekend delivery.",
+      "Certification of accuracy included."
+    ],
+    "commonMistakes": [
+      "Billing by target word count (unpredictable)",
+      "Not charging for formatting/DTP work",
+      "Forgetting to specify currency for international clients"
+    ]
+  },
+  {
+    "slug": "plumbing-service-invoice-template",
+    "industryName": "Plumbers",
+    "seoTitle": "Plumbing Invoice: Emergency Fees, Parts & Labor",
+    "seoDescription": "Create plumbing invoices with emergency call-out fees, parts lists, and labor hours. specific sections for warranty info and permit fees.",
+    "heroTitle": "Invoice Template for Plumbers",
+    "introText": "Plumbing jobs often involve emergency hours and specialized parts. Your invoice needs to justify 'Emergency Call-out Fees' and list parts clearly. For larger jobs, separate rough-in and trim-out phases.",
+    "painPoints": [
+      "Justify Emergency/After-hours premiums",
+      "List small parts (fittings, glue) vs major fixtures",
+      "Detail scope of warranty on leaks/clogs"
+    ],
+    "defaultLineItems": [
+      { "description": "Emergency Service Call (After hours)", "price": 0 },
+      { "description": "Water Heater Installation (Labor)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I charge for small fittings?", "answer": "Use a 'Consumables & Fittings' line item with a flat fee or percentage, rather than listing every single copper elbow." },
+      { "question": "Should I itemize the water heater cost?", "answer": "Yes, list the unit cost separate from labor so the customer sees the equipment value." }
+    ],
+    "bestPractices": [
+      "Include a 'Work Completed' description for records",
+      "State warranty terms clearly (e.g., 30 days on drain cleaning)",
+      "Note if work was done to code/permitted"
+    ],
+    "clauseExamples": [
+      "Payment due upon completion of work.",
+      "30-day warranty on labor; manufacturer warranty applies to parts.",
+      "Customer acknowledges receipt of work in good order."
+    ],
+    "commonMistakes": [
+      "Surprising clients with hidden emergency fees",
+      "Not noting existing damage before starting work",
+      "Vague descriptions like 'Fixed leak'"
+    ]
+  },
+  {
+    "slug": "cleaning-services-invoice",
+    "industryName": "Cleaning Services",
+    "seoTitle": "Cleaning Invoice: Commercial, Residential & Deep Clean",
+    "seoDescription": "Invoice for cleaning services. Commercial vs residential rates, deep clean surcharges, and frequency discounts. Track supplies usage.",
+    "heroTitle": "Invoice Generator for Cleaning Companies",
+    "introText": "Cleaning invoices differ for Commercial (sq ft or contract) vs. Residential (flat fee or hourly). You need to account for 'Deep Clean' initial visits vs. maintenance cleans, and note if supplies are included or billed.",
+    "painPoints": [
+      "Differentiate Initial Deep Clean vs Recurring",
+      "Bill commercial clients by Square Footage",
+      "Handle lock-out fees if client isn't home"
+    ],
+    "defaultLineItems": [
+      { "description": "Residential Cleaning - Bi-weekly Standard", "price": 0 },
+      { "description": "Deep Clean Surcharge (Initial Visit)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What is a lock-out fee?", "answer": "A fee charged when the cleaner arrives but cannot access the property. It compensates for travel and lost time." },
+      { "question": "How do I invoice for supplies?", "answer": "Usually included in the rate, but for commercial jobs, you can bill 'Restocking Supplies' (toilet paper, soap) as separate line items." }
+    ],
+    "bestPractices": [
+      "List the specific areas/rooms cleaned",
+      "Note next scheduled appointment on invoice",
+      "Include a checklist of completed tasks"
+    ],
+    "clauseExamples": [
+      "$50 Lock-out fee applies if access is not provided.",
+      "Payment due within 7 days of service.",
+      "Rate includes all cleaning supplies and equipment."
+    ],
+    "commonMistakes": [
+      "Underpricing the initial 'Deep Clean'",
+      "Not having a cancellation policy",
+      "Failing to invoice for restocking paper products"
+    ]
+  },
+  {
+    "slug": "fitness-personal-trainer-invoice",
+    "industryName": "Personal Trainers",
+    "seoTitle": "Personal Trainer Invoice: Session Packs & Cancellations",
+    "seoDescription": "Invoice for personal training sessions. Sell packages (5/10 packs), track usage, and enforce cancellation policies. Professional receipt for health insurance reimbursement.",
+    "heroTitle": "Invoice Template for Personal Trainers",
+    "introText": "Trainers often sell 'Session Packs'. The invoice serves as a tracker: 'Session 1 of 10'. It's also crucial for clients who need receipts for health insurance reimbursement or wellness programs.",
+    "painPoints": [
+      "Track remaining sessions in a prepaid package",
+      "Enforce 24-hour cancellation policies",
+      "Provide details for Health Savings Account (HSA) reimbursement"
+    ],
+    "defaultLineItems": [
+      { "description": "10-Session Personal Training Package", "price": 0 },
+      { "description": "Nutritional Consultation (1 Hour)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I handle missed sessions?", "answer": "If a client cancels late, invoice it as a 'Late Cancel' and deduct it from their package or bill it directly." },
+      { "question": "What details do insurance companies need?", "answer": "They usually need your Certification Number, NPI (if applicable), dates of service, and specific CPT codes if you are working medically." }
+    ],
+    "bestPractices": [
+      "State expiration date for session packages",
+      "Include your Certification/License number",
+      "Clearly mark 'Paid' for reimbursement receipts"
+    ],
+    "clauseExamples": [
+      "Sessions expire 6 months from purchase date.",
+      "Cancellations less than 24 hours in advance are forfeited.",
+      "No refunds on unused sessions."
+    ],
+    "commonMistakes": [
+      "Not tracking session usage on the invoice",
+      "Lenient cancellation enforcement costing revenue",
+      "Missing contact info required for insurance claims"
+    ]
+  },
+  {
+    "slug": "interior-design-invoice-template",
+    "industryName": "Interior Designers",
+    "seoTitle": "Interior Design Invoice: FF&E, Markups & Design Fees",
+    "seoDescription": "Invoice for interior design fees, FF&E procurement, and markups. Manage reimbursable expenses, deposits, and tax on furniture vs services.",
+    "heroTitle": "Invoice Generator for Interior Designers",
+    "introText": "Interior Design billing is complex: you have Design Fees (Taxable?), Procurement of Furniture/Fixtures (FF&E), and Markups. You must clearly separate 'Reimbursable Items' from your 'Professional Services' for sales tax compliance.",
+    "painPoints": [
+      "Handle Procurement (buying for client) and Markups",
+      "Separate Design Fees from Tangible Goods (Sales Tax)",
+      "Track deposits against expensive furniture orders"
+    ],
+    "defaultLineItems": [
+      { "description": "Design Consultation Fee (Flat Rate)", "price": 0 },
+      { "description": "FF&E Procurement: Living Room Sofa", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "How do I show the markup?", "answer": "You can either bundle it into the item price or show it as a 'Procurement Fee' line item (e.g., Cost + 20%)." },
+      { "question": "When do I invoice for furniture?", "answer": "Always invoice 100% upfront for furniture orders. Do not use your own cash flow to buy client goods." }
+    ],
+    "bestPractices": [
+      "Include photos or links to items being purchased",
+      "State 'Estimated Shipping' if actual is unknown",
+      "Use a 'Proposal' first, then convert to Invoice"
+    ],
+    "clauseExamples": [
+      "Furniture orders require 100% prepayment.",
+      "Design fees are non-refundable.",
+      "Freight and delivery charges are estimated and billed at cost."
+    ],
+    "commonMistakes": [
+      "Buying furniture before receiving client funds",
+      "Charging wrong sales tax rates on services",
+      "Vague shipping cost estimates"
+    ]
+  },
+  {
+    "slug": "tutor-teacher-invoice-template",
+    "industryName": "Tutors & Private Teachers",
+    "seoTitle": "Tutor Invoice: Hourly Lessons, Semester Packs & Materials",
+    "seoDescription": "Invoice for private tutoring and lessons. Bill hourly or by semester. Include materials fees and late cancellation terms.",
+    "heroTitle": "Invoice Template for Tutors and Teachers",
+    "introText": "Tutors need simple, recurring invoicing. Whether charging hourly or per semester, it's important to bill for 'Materials' (books, sheet music) and have a clear policy for missed lessons to maintain income stability.",
+    "painPoints": [
+      "Bill for block lessons (e.g., 4 lessons/month)",
+      "Charge for books and learning materials",
+      "Handle makeup lesson credits"
+    ],
+    "defaultLineItems": [
+      { "description": "Math Tutoring: September (4 Sessions)", "price": 0 },
+      { "description": "Textbook & Workbook Fee", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Should I bill in advance?", "answer": "Yes, billing monthly in advance secures the time slot and prevents payment chasing after lessons are done." },
+      { "question": "How do I handle makeups?", "answer": "Don't refund; offer a credit or makeup slot. Note this policy on the invoice." }
+    ],
+    "bestPractices": [
+      "List specific dates of lessons covered",
+      "Invoice via email before the first lesson of the month",
+      "Include payment methods (Venmo/Zelle/Bank) clearly"
+    ],
+    "clauseExamples": [
+      "Tuition due by the 1st of the month.",
+      "24-hour notice required for cancellations to receive makeup credit.",
+      "Materials fee is non-refundable."
+    ],
+    "commonMistakes": [
+      "Billing after lessons are completed (high risk)",
+      "Not charging for last-minute cancellations",
+      "Forgetting to bill for sheet music or books"
+    ]
+  },
+  {
+    "slug": "real-estate-commission-invoice",
+    "industryName": "Real Estate Agents",
+    "seoTitle": "Real Estate Invoice: Commission, Marketing & Staging",
+    "seoDescription": "Invoice for real estate commissions and marketing fees. Detail transaction addresses, split percentages, and staging reimbursement.",
+    "heroTitle": "Invoice Generator for Real Estate Agents",
+    "introText": "While commissions are often handled by escrow, agents invoice for 'Marketing Fees', 'Staging Reimbursement', or B2B referral fees. Clear property references and split percentages are required for broker processing.",
+    "painPoints": [
+      "Invoice Broker for Commission Split",
+      "Bill client for advanced marketing/staging costs",
+      "Reference Escrow/Transaction numbers"
+    ],
+    "defaultLineItems": [
+      { "description": "Commission: 123 Main St (3% of Sale Price)", "price": 0 },
+      { "description": "Reimbursement: Professional Photography", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Who do I address the invoice to?", "answer": "Usually the Managing Broker or the Escrow Company, depending on state laws regarding direct payment." },
+      { "question": "How do I expense staging?", "answer": "If you paid for staging upfront, attach the vendor invoice and list it as a reimbursement line item." }
+    ],
+    "bestPractices": [
+      "Include the MLS Number and Property Address",
+      "Calculate the exact split math on the invoice",
+      "Attach closing statement if available"
+    ],
+    "clauseExamples": [
+      "Commission payable upon successful closing of escrow.",
+      "Marketing expenses to be reimbursed regardless of sale outcome.",
+      "Referral fee of 25% due to referring agent."
+    ],
+    "commonMistakes": [
+      "Math errors on commission percentages",
+      "Missing the Escrow File Number",
+      "Invoicing client for items covered by commission"
+    ]
+  },
+  {
+    "slug": "software-saas-invoice-template",
+    "industryName": "Software & SaaS Devs",
+    "seoTitle": "SaaS Invoice: Subscription, Seats & Implementation",
+    "seoDescription": "Invoice for SaaS subscriptions and enterprise software. Handle user seat counts, annual contracts, implementation fees, and SLAs.",
+    "heroTitle": "Invoice Generator for SaaS Companies",
+    "introText": "SaaS billing is unique: you deal with 'Seats', 'Annual vs Monthly' terms, and 'Implementation Fees'. Enterprise clients need specific PO numbers and tax IDs (VAT/GST) to process these large payments.",
+    "painPoints": [
+      "Prorate mid-cycle upgrades or added seats",
+      "Bill for one-time Implementation/Onboarding",
+      "Include PO Number and Tax ID for Enterprise"
+    ],
+    "defaultLineItems": [
+      { "description": "Enterprise Plan (10 Seats) - Annual", "price": 0 },
+      { "description": "One-time Onboarding & Setup Fee", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "What is proration?", "answer": "If a user upgrades in the middle of a billing cycle, you charge only for the remaining days. Your invoice line item should say 'Pro-rated upgrade (15 days)'." },
+      { "question": "Do I need to charge sales tax on SaaS?", "answer": "It depends heavily on the customer's location (economic nexus). Always have a field for Tax ID/VAT Number." }
+    ],
+    "bestPractices": [
+      "Clearly state the 'Service Period' (Start/End dates)",
+      "Include Bank Transfer (ACH/Wire) instructions for large amounts",
+      "Add 'Net 30' terms for enterprise contracts"
+    ],
+    "clauseExamples": [
+      "Subscription period: Jan 1, 2024 - Dec 31, 2024.",
+      "Payment due Net 30. Late fees of 1.5% apply.",
+      "Service governed by Master Services Agreement (MSA)."
+    ],
+    "commonMistakes": [
+      "Forgetting the Purchase Order (PO) number",
+      "Not defining the service dates clearly",
+      "Failing to separate setup fees from recurring revenue"
+    ]
+  },
+  {
+    "slug": "handyman-invoice-template",
+    "industryName": "Handyman Services",
+    "seoTitle": "Handyman Invoice: Hourly Labor & Small Parts",
+    "seoDescription": "Simple invoice for handyman jobs. Bill hourly labor, itemize materials purchased, and add trip charges. Ideal for small repairs and maintenance.",
+    "heroTitle": "Invoice Template for Handyman Services",
+    "introText": "Handyman work is fast-paced. You need a simple invoice that separates 'Labor' from 'Materials bought at Hardware Store'. Transparency on material costs builds trust with homeowners.",
+    "painPoints": [
+      "Combine multiple small jobs into one invoice",
+      "Reimburse materials (with or without markup)",
+      "Charge minimum service fees"
+    ],
+    "defaultLineItems": [
+      { "description": "Labor: Drywall Repair & Painting (2 hrs)", "price": 0 },
+      { "description": "Materials: Paint, Spackle, Tape", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "Should I markup materials?", "answer": "Yes, it's standard to add 10-20% markup to cover your time shopping and transporting materials. Or bill the time spent shopping." },
+      { "question": "What is a minimum service fee?", "answer": "A minimum charge (e.g., 1 hour labor) ensures you don't lose money on tiny 10-minute jobs." }
+    ],
+    "bestPractices": [
+      "Attach a photo of the receipt for materials",
+      "Break down labor by task if possible",
+      "Accept digital payments (QR code) on the spot"
+    ],
+    "clauseExamples": [
+      "Payment due upon completion.",
+      "Materials billed at cost plus 15% handling fee.",
+      "Work area cleaned and debris removed."
+    ],
+    "commonMistakes": [
+      "Lumping labor and materials into one lump sum",
+      "Forgetting to charge for the drive time/trip fee",
+      "Handwritten invoices that are hard to read"
+    ]
+  },
+  {
+    "slug": "makeup-artist-invoice-template",
+    "industryName": "Makeup Artists",
+    "seoTitle": "MUA Invoice: Bridal Packages, Travel & Day Rates",
+    "seoDescription": "Invoice for makeup artistry. Bill for bridal packages, trials, travel fees, and day rates. Include deposit terms and overtime policies.",
+    "heroTitle": "Invoice Generator for Makeup Artists (MUA)",
+    "introText": "MUAs, especially in weddings or commercial shoots, need to invoice for 'Day Rates', 'Travel/Mileage', and 'Kit Fees'. Bridal contracts specifically need to track non-refundable deposits and 'Trial Run' costs.",
+    "painPoints": [
+      "Manage Bridal Deposits and Final Balances",
+      "Charge for Travel/Mileage to location",
+      "Bill for Assistant fees or Early Morning starts"
+    ],
+    "defaultLineItems": [
+      { "description": "Bridal Makeup Package (Includes Trial)", "price": 0 },
+      { "description": "Travel Fee (50 miles roundtrip)", "price": 0 }
+    ],
+    "faqs": [
+      { "question": "When do I collect the balance?", "answer": "For weddings, collect the balance 1-2 weeks *before* the big day so you aren't chasing money at the reception." },
+      { "question": "What is a kit fee?", "answer": "A fee (sometimes included in day rate) covering the usage of your expensive cosmetics and disposables." }
+    ],
+    "bestPractices": [
+      "List the start and end time explicitly",
+      "Charge an 'Early Start Fee' for times before 6 AM",
+      "Include specific headcount (e.g., 5 Bridesmaids)"
+    ],
+    "clauseExamples": [
+      "Remaining balance due 14 days prior to event date.",
+      "Non-refundable deposit required to book date.",
+      "Parking fees to be reimbursed by client."
+    ],
+    "commonMistakes": [
+      "Collecting payment on the wedding day (stressful)",
+      "Not charging for travel time",
+      "Underestimating the time per face"
+    ]
+  }
+]

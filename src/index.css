@@ -1,0 +1,706 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 174 72% 56%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 98%;
+    --accent-foreground: 217 91% 60%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.5rem;
+
+    /* Custom invoice design tokens */
+    --invoice-border: 220 13% 91%;
+    --invoice-bg: 0 0% 98%;
+    --invoice-header: 217 91% 60%;
+
+    /* Shadows */
+    --shadow-soft: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-medium: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-large: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 174 72% 56%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 217 33% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 18%;
+    --accent-foreground: 217 91% 60%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 18%;
+    --input: 217 33% 18%;
+    --ring: 217 91% 60%;
+
+    --invoice-border: 217 33% 18%;
+    --invoice-bg: 222 47% 11%;
+    --invoice-header: 217 91% 60%;
+  }
+}
+
+/* 页面进入淡入动画，提升切换的顺畅感 */
+@keyframes page-fade-in-keyframes {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.page-fade-in {
+  animation: page-fade-in-keyframes 240ms ease-out;
+}
+
+/* 指南页头图样式：居中、圆角与柔和阴影；宽度≤容器90% */
+.guide-hero-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 16px auto 18px; /* 15–20px 间距 */
+}
+.guide-hero {
+  width: 100%;
+  height: auto;
+  max-width: 1200px;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08), 0 6px 12px rgba(0,0,0,0.06);
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 280ms ease, transform 280ms ease, box-shadow 280ms ease;
+}
+.guide-hero.loading {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.guide-hero.loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 640px) {
+  .guide-hero { border-radius: 12px 12px 0 0; }
+}
+
+/* 卡片容器：使图片与正文在同一视觉容器中对齐 */
+.guide-card {
+  max-width: 980px;
+  margin: 20px auto 28px;
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+  overflow: hidden;
+}
+.guide-content {
+  padding: 18px 24px 28px; /* 顶部 18px，符合 15-20px 要求 */
+}
+.guide-content h1 { margin-top: 6px; }
+.guide-content article { color: hsl(var(--muted-foreground)); }
+
+/* Help 页面卡片与布局（遵循图2视觉风格） */
+.help-card {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+.help-toc { position: relative; }
+@media (min-width: 768px) {
+  .help-toc { position: sticky; top: 96px; }
+}
+.help-content { background: hsl(var(--card)); border-radius: 12px; padding: 24px 28px 32px; }
+.toc-link { display: block; font-size: 0.92rem; color: hsl(var(--foreground)); padding-left: 10px; }
+.toc-link:hover { text-decoration: underline; }
+
+/* Help typography: smaller headings, relaxed reading width and spacing */
+.help-content { max-width: 75ch; }
+.help-content h2 { font-size: 20px; line-height: 1.45; margin: 12px 0 8px; font-weight: 700; }
+.help-content h3 { font-size: 16px; line-height: 1.5; margin: 10px 0 6px; font-weight: 600; }
+.help-content h4 { font-size: 15px; line-height: 1.5; margin: 8px 0 6px; font-weight: 600; }
+.help-content p { font-size: 15px; line-height: 1.7; margin: 6px 0; color: hsl(var(--foreground)); }
+.help-content ol, .help-content ul { padding-left: 1.25rem; }
+.help-content hr { margin: 18px 0; }
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ===== Reading experience & heading hierarchy ===== */
+@layer components {
+  .reading-container {
+    @apply mx-auto max-w-[800px] px-4 md:px-6 lg:px-8;
+  }
+}
+
+/* 文本断词与平衡工具类，提升多语言长文本的可读性 */
+@layer utilities {
+  .hyphens-auto { hyphens: auto; }
+  /* 支持浏览器时启用文本平衡，避免标题出现极端换行 */
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+}
+
+@layer base {
+  /* 标题层级与行高（专业出版物风格） */
+  h1 { line-height: 1.5; }
+  h2 { line-height: 1.5; }
+  h3 { line-height: 1.5; }
+  h4 { line-height: 1.5; }
+  h5 { line-height: 1.5; }
+  h6 { line-height: 1.5; }
+
+  /* 段落可读性与间距：行高1.75，段落间距约为2×行高 */
+  p { line-height: 1.75; font-size: 1rem; }
+  @media (min-width: 768px) { p { font-size: 1.125rem; } }
+  p + p { margin-top: 3em; }
+}
+
+/* ===== Mobile responsiveness for core blocks (320–414px) ===== */
+@media (max-width: 414px) {
+  /* 防止关键容器溢出 */
+  .bg-card,
+  .invoice-preview,
+  .reading-container,
+  .container,
+  .help-content,
+  .guide-card {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* 预览内容在小屏时占满宽度并允许横向滚动 */
+  #invoice-preview-content {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 16px !important;
+  }
+
+  /* 发票表格在小屏最小宽度，外层负责横向滚动 */
+  .items-wrapper { overflow-x: auto; }
+  .items { min-width: 480px; }
+}
+
+/****************************************************
+ * INVOICE · Minimal Pro (matching "Image 2" layout)
+ * Drop-in override — append at the end of your css
+ ****************************************************/
+
+/* ========== Tokens (grayscale only) ========== */
+:root {
+  --inv-font: "Inter", "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --inv-text: #111;             /* primary text */
+  --inv-muted: #555;            /* secondary text */
+  --inv-hairline: #e5e5e5;      /* light rules */
+  --inv-strong-line: #000;      /* black rule / header bg */
+  --inv-bg: #fff;               /* white background */
+}
+
+/* 作用域：主预览与迷你预览一致 */
+#invoice-preview-content,
+.invoice-preview {
+  font-family: var(--inv-font) !important;
+  color: var(--inv-text) !important;
+  letter-spacing: 0 !important;
+  line-height: 1.5 !important;
+  background: var(--inv-bg) !important;
+}
+
+/* ========== 页面留白与整体尺寸（屏幕/打印一致） ========== */
+#invoice-preview-content {
+  max-width: 190mm !important;            /* 视觉宽度参照图片2 */
+  margin: 0 auto !important;
+  padding: 14mm 12mm !important;          /* 四周留白 */
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+/* 导出克隆：取消预览用的 max-width 限制，使用全幅 A4 尺寸 */
+.for-pdf .invoice-preview.pdf-export {
+  max-width: none !important;
+}
+
+/* ========== 顶部标题 ========== */
+#invoice-preview-content .inv-title,
+.invoice-preview .inv-title,
+#invoice-preview-content h1.inv,          /* 兼容你已有标题 */
+.invoice-preview h1.inv {
+  font-size: 42px !important;             /* “INVOICE” 大标题 */
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+  margin: 0 0 10mm 0 !important;
+  color: var(--inv-text) !important;
+}
+
+/* ========== 顶部信息区：两栏网格 ========== */
+/* 结构建议：
+  <div class="inv-header">
+    <div class="inv-meta">   左：No / Date / DueDate / Interest … </div>
+    <div class="inv-sender"> 右：Your company … </div>
+  </div>
+*/
+#invoice-preview-content .inv-header,
+.invoice-preview .inv-header {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 12mm !important;
+  align-items: start !important;
+  margin-bottom: 8mm !important;
+}
+
+#invoice-preview-content .inv-meta .row,
+#invoice-preview-content .inv-sender .row,
+.invoice-preview .inv-meta .row,
+.invoice-preview .inv-sender .row {
+  display: grid !important;
+  grid-template-columns: 28mm 1fr !important; /* 左标签列固定宽度 */
+  column-gap: 6mm !important;
+  margin: 0 0 2.5mm 0 !important;
+  font-size: 12px !important;
+}
+
+#invoice-preview-content .inv-meta .label,
+#invoice-preview-content .inv-sender .label,
+.invoice-preview .inv-meta .label,
+.invoice-preview .inv-sender .label {
+  color: var(--inv-muted) !important;
+  font-weight: 600 !important;
+}
+
+#invoice-preview-content .inv-meta .value,
+#invoice-preview-content .inv-sender .value,
+.invoice-preview .inv-meta .value,
+.invoice-preview .inv-sender .value {
+  color: var(--inv-text) !important;
+  font-weight: 600 !important;
+}
+
+/* 专业简约版式：统一字体、间距与层级，仅作用于发票内容区域 */
+@layer components {
+  /* 统一版式：主预览(#invoice-preview-content)与迷你预览(.invoice-preview)共用 */
+  #invoice-preview-content,
+  .invoice-preview {
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+    color: hsl(var(--foreground));
+  }
+
+  #invoice-preview-content h1,
+  .invoice-preview h1 {
+    font-size: 28px;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    margin: 0 0 12px 0;
+    font-weight: 800;
+    color: hsl(var(--foreground));
+  }
+
+  #invoice-preview-content h3,
+  .invoice-preview h3 {
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    margin: 0 0 8px 0;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+  }
+
+  #invoice-preview-content p,
+  #invoice-preview-content .text-sm,
+  #invoice-preview-content .text-gray-600,
+  .invoice-preview p,
+  .invoice-preview .text-sm,
+  .invoice-preview .text-gray-600 {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    letter-spacing: 0.002em !important;
+    margin: 0 0 6px 0 !important;
+    color: hsl(var(--foreground)) !important;
+  }
+
+  /* 调整常见文本工具类在发票中的字号，使整体更商务化 */
+  #invoice-preview-content .text-base,
+  .invoice-preview .text-base {
+    font-size: 12px !important;
+  }
+  #invoice-preview-content .text-lg,
+  .invoice-preview .text-lg {
+    font-size: 14px !important;
+  }
+
+  /* 表格：简约边线与舒适行距 */
+  #invoice-preview-content table,
+  .invoice-preview table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+  }
+
+  #invoice-preview-content thead th,
+  .invoice-preview thead th {
+    padding: 8px 6px !important;
+    font-size: 12px;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+    border-bottom: 2px solid var(--inv-strong-line) !important;
+  }
+
+  #invoice-preview-content tbody td,
+  .invoice-preview tbody td {
+    padding: 8px 6px !important;
+    font-size: 12px;
+    border-bottom: 1px solid var(--inv-hairline);
+  }
+
+  /* 总计区域：层级清晰与间距统一 */
+  #invoice-preview-content .totals-block,
+  .invoice-preview .totals-block {
+    width: 256px;
+  }
+  #invoice-preview-content .totals-block .row,
+  .invoice-preview .totals-block .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    font-size: 12px;
+  }
+  #invoice-preview-content .totals-block .total,
+  .invoice-preview .totals-block .total {
+    border-top: 2px solid var(--inv-strong-line);
+    font-weight: 700;
+    font-size: 16px;
+    padding-top: 10px;
+  }
+
+  /* Notes 区域分隔线（与参考图一致的细线） */
+  #invoice-preview-content .notes-sep,
+  .invoice-preview .notes-sep {
+    border-top: 1px solid var(--inv-hairline) !important;
+  }
+
+  /* 图片与文字关系：logo 不挤压文本，保持清晰留白 */
+  #invoice-preview-content img,
+  .invoice-preview img {
+    display: block;
+    object-fit: contain;
+    max-height: 64px;
+    height: auto;
+    width: auto;
+    margin: 0 0 12px 0;
+  }
+
+  /* 去除不必要装饰：阴影/过深边框由打印样式已移除，此处保持极简 */
+}
+
+/* ===== Minimal class version (semantic, drop-in) ===== */
+/* Root container */
+#invoice-preview-content.invoice,
+.invoice-preview.invoice,
+.invoice {
+  max-width: 190mm !important;
+  margin: 0 auto !important;
+  padding: 14mm 12mm !important;
+  background: var(--inv-bg) !important;
+  color: var(--inv-text) !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+
+/* Header grid */
+#invoice-preview-content .header,
+.invoice .header {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 12mm !important;
+  align-items: start !important;
+  margin-bottom: 8mm !important;
+}
+
+/* Branding */
+.invoice .branding { display: flex; align-items: flex-end; gap: 6mm; }
+.invoice .branding .logo { max-height: 64px; height: auto; width: auto; }
+.invoice .branding .title,
+.invoice .inv-title { font-size: 42px; font-weight: 800; letter-spacing: 0.02em; margin: 0; }
+
+/* Facts (meta rows) */
+.invoice .facts .row { display: grid; grid-template-columns: 28mm 1fr; column-gap: 6mm; margin: 0 0 2.5mm 0; font-size: 12px; }
+.invoice .facts .label { color: var(--inv-muted); font-weight: 600; }
+.invoice .facts .value { color: var(--inv-text); font-weight: 600; }
+
+/* Parties area */
+.invoice .parties { border-top: 1px solid var(--inv-hairline); padding-top: 6mm; display: grid; grid-template-columns: 1fr 1fr; gap: 12mm; margin-bottom: 8mm; }
+.invoice .parties .section { font-size: 14px; font-weight: 600; margin-bottom: 2mm; }
+.invoice .muted { color: var(--inv-muted); }
+.invoice .strong { font-weight: 600; }
+
+/* Items table */
+.invoice table.items { width: 100%; border-collapse: collapse; table-layout: auto; margin-bottom: 8mm; }
+.invoice table.items thead tr { background: var(--inv-strong-line) !important; }
+.invoice table.items thead th { color: #fff !important; padding: 8px 6px !important; font-size: 12px; font-weight: 700; border-bottom: 2px solid var(--inv-strong-line) !important; }
+.invoice table.items tbody td { padding: 8px 6px !important; font-size: 12px; border-bottom: 1px solid var(--inv-hairline); }
+/* Alignment by column */
+/* .invoice table.items thead th:nth-child(1), .invoice table.items tbody td:nth-child(1) { text-align: left; }
+.invoice table.items thead th:nth-child(2), .invoice table.items tbody td:nth-child(2) { text-align: center; }
+.invoice table.items thead th:nth-child(3), .invoice table.items tbody td:nth-child(3) { text-align: right; }
+.invoice table.items thead th:nth-child(4), .invoice table.items tbody td:nth-child(4) { text-align: right; } */
+
+.invoice table.items thead th:nth-child(1) { text-align: left; }
+.invoice table.items thead th:nth-child(2){ text-align: center; }
+.invoice table.items thead th:nth-child(3){ text-align: right; }
+.invoice table.items thead th:nth-child(4){ text-align: right; }
+
+/* Totals block */
+.invoice .totals { display: flex; justify-content: flex-end; margin-bottom: 8mm; }
+.invoice .totals .box { width: 256px; }
+.invoice .totals .row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; font-size: 12px; }
+.invoice .totals .row.total { border-top: 2px solid var(--inv-strong-line); font-weight: 800; font-size: 16px; padding-top: 10px; }
+
+/* Notes section */
+.invoice .notes { border-top: 1px solid var(--inv-hairline); padding-top: 4mm; }
+
+@layer base {
+  /* 强制导出类：在屏幕环境下应用与打印相同的核心布局 */
+  .pdf-export {
+    position: static;
+    box-sizing: border-box;
+    display: block;
+    margin: 0 auto;
+    background: white;
+    box-shadow: none;
+    border: 0;
+  }
+  .pdf-export *,
+  .pdf-export h1,
+  .pdf-export h2,
+  .pdf-export h3,
+  .pdf-export h4,
+  .pdf-export p {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color: hsl(var(--foreground));
+  }
+
+  /* html2canvas 对 CSS Grid 的支持有限，导出时为关键区域提供 Flex 回退 */
+  .pdf-export .inv-header {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 12mm !important;
+    width: 100% !important;
+  }
+
+  .pdf-export .inv-meta .row,
+  .pdf-export .inv-sender .row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    gap: 6mm !important;
+    margin: 0 0 2.5mm 0 !important;
+  }
+
+  .pdf-export .inv-meta .label,
+  .pdf-export .inv-sender .label {
+    min-width: 28mm !important;
+    width: 28mm !important;
+    font-weight: 600 !important;
+    color: var(--inv-muted) !important;
+  }
+
+  .pdf-export .inv-meta .value,
+  .pdf-export .inv-sender .value {
+    flex: 1 1 auto !important;
+    font-weight: 600 !important;
+    color: var(--inv-text) !important;
+  }
+
+  /* Simplified template export style */
+  .pdf-export.template-minimal .branding .logo { display: none !important; }
+  .pdf-export.template-minimal .notes { display: none !important; }
+  .pdf-export.template-minimal .header .facts .row .label { color: var(--inv-muted) !important; }
+  .pdf-export.template-minimal .items th, .pdf-export.template-minimal .items td { font-size: 12px !important; }
+  .pdf-export.template-minimal .totals .box .row { font-size: 12px !important; }
+}
+
+/* html2canvas measures the text baseline with a 1px inline image in body.
+   Tailwind's block image reset otherwise shifts glyphs below their measured lines. */
+body:has(> .for-pdf) > div > img[width="1"][height="1"] {
+  display: inline;
+}
+
+/* Keep the printable invoice within the paper width even for unbroken IDs and notes. */
+.for-pdf .invoice-preview,
+#invoice-preview-content {
+  --foreground: 0 0% 7%;
+  overflow-wrap: anywhere;
+}
+
+.for-pdf .invoice-preview .branding,
+#invoice-preview-content .branding {
+  flex-wrap: wrap;
+}
+
+.for-pdf .invoice-preview .items-wrapper {
+  overflow: visible;
+}
+
+.for-pdf .invoice-preview table.items {
+  table-layout: fixed;
+  min-width: 0;
+}
+
+.for-pdf .invoice-preview table.items th:first-child {
+  width: 46%;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  /* Hide siblings only on pages that actually contain a full invoice. */
+  body:has(#invoice-preview-content) *:not(#invoice-preview-content):not(#invoice-preview-content *):not(:has(#invoice-preview-content)) {
+    display: none !important;
+  }
+
+  /* Sticky, grid and scrolling ancestors would otherwise clip page fragments. */
+  *:has(#invoice-preview-content),
+  #invoice-preview-content.invoice {
+    display: block !important;
+    position: static !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    transform: none !important;
+    animation: none !important;
+    background: white !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #invoice-preview-content {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #invoice-preview-content .items-wrapper {
+    overflow: visible;
+  }
+
+  #invoice-preview-content table.items {
+    table-layout: fixed;
+    min-width: 0;
+  }
+
+  #invoice-preview-content table.items th:first-child {
+    width: 46%;
+  }
+
+  #invoice-preview-content thead {
+    display: table-header-group;
+    break-after: avoid;
+  }
+
+  #invoice-preview-content .header,
+  #invoice-preview-content .parties,
+  #invoice-preview-content tr,
+  #invoice-preview-content .totals {
+    break-inside: avoid;
+  }
+
+  #invoice-preview-content .notes h3 {
+    break-after: avoid;
+  }
+}
+
+/* ---------- Center header cells in all contexts ---------- */
+
+/* 屏幕预览（两种表结构都兼容） */
+#invoice-preview-content .inv-table thead th,
+#invoice-preview-content table.items thead th,
+.invoice table.items thead th {
+  text-align: left !important;
+  vertical-align: middle !important;
+  line-height: 1.4 !important;
+}
+
+/* 导出 for-pdf */
+.for-pdf #invoice-preview-content .inv-table thead th,
+.for-pdf #invoice-preview-content table.items thead th,
+.for-pdf .invoice table.items thead th {
+  text-align: left !important;
+  vertical-align: middle !important;
+  /* line-height: 1.4 !important; */
+}
+
+/* 打印 */
+@media print {
+  #invoice-preview-content .inv-table thead th,
+  #invoice-preview-content table.items thead th,
+  .invoice table.items thead th {
+    text-align: left !important;
+    vertical-align: middle !important;
+    line-height: 1.4 !important;
+  }
+}
